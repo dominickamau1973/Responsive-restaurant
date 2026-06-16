@@ -1,0 +1,88 @@
+.container {
+  max-width: 1500px;
+  margin-bottom: 20px;
+}
+.container header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+}
+.container nav {
+  display: flex;
+  gap: 20px;
+  margin-right: 20px;
+}
+h1 {
+  font-size: 40px;
+}
+#hero {
+  width: 100%;
+  height: 600px;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("/Images\ and\ icons/dish.jpg") no-repeat center / cover;
+  color: white;
+}
+.container1 {
+  max-width: 1000px;
+  margin: 0 auto;
+  width: 90%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.info {
+  text-align: center;
+}
+.info h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+.info button {
+  background-color: #ff6347;
+  padding: 10px 20px;
+}
+.menu {
+  font-size: 14px;
+}
+.menu-heading {
+  margin: 0;
+  padding-bottom: 1em;
+  border-bottom: 2px solid rgb(219, 213, 213);
+}
+
+.menu-item {
+  display: flex;
+}
+.garlic {
+  width: 80px;
+  height: 80px;
+  flex-shrink: 0;
+  object-fit: cover;
+  margin-right: 1.5em;
+}
+.item-text {
+  flex-grow: 1;
+}
+.item-heading {
+  display: flex;
+  justify-content: space-between;
+  margin: 0;
+}
+.item-name {
+  margin-right: 1.5em;
+}
+.item-description {
+  line-height: 1.6em;
+}
+#Menu {
+  margin-bottom: 20px;
+  font-size: 30px;
+  text-align: center;
+}
+#about {
+  text-align: center;
+}
